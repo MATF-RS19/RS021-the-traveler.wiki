@@ -1,4 +1,4 @@
-# **Tasks**
+# **TODO list**
 
 ## **Jovana**
 ### pocetni meni
